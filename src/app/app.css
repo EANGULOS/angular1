@@ -1,0 +1,42 @@
+/* Estilo del botón */
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 10px;
+  margin: 5px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Lista con transición */
+.lista-productos {
+  overflow: hidden;
+  transition: all 0.3s ease;
+  background: #f9f9f9;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* Elementos de la lista */
+.lista-productos ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lista-productos li {
+  padding: 5px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.lista-productos li:last-child {
+  border-bottom: none;
+}
